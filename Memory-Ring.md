@@ -42,9 +42,15 @@ My favorite Apple watch faces:
 - Solar Graph: Updates over time 
 
 
-
 ## Visual Inspiration
 - Inspiration collected on this [Pinterest board](https://www.pinterest.com/beanrelly/time-fall-2024/)
 
+
+## 3D Models
+- [Maker World Collection](https://makerworld.com/@sharell.bryant/collections/3573536)
+
+
+## Video Inspiration
+- [Youtube Playlist with Tutorials and visual inspiration](https://youtube.com/playlist?list=PLxBacqAIdVKtskesW7yrGd2mYNW1ZIqMn&si=WypOtfzmWMJ-zggi)
 
 
