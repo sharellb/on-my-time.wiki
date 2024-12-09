@@ -43,3 +43,8 @@ My favorite Apple watch faces:
 
 
 
+## Visual Inspiration
+- Inspiration collected on this [Pinterest board](https://www.pinterest.com/beanrelly/time-fall-2024/)
+
+
+
