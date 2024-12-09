@@ -1,5 +1,7 @@
 
-# Memory Ring
+# Memory Ring - from On My Time Collection 
+
+Class [Slides](https://docs.google.com/presentation/d/1ssH7GPJYJNzozy28WJtSwmP4oTNsuiMMZS-1jfoboMo/edit#slide=id.g31b5919df7e_0_577)presented 12/02/24 in [Class 13](https://www.fddrsn.net/teaching/time/02024-time-syllabus/#class-13-december-02-finals-i)
 
 
 ## Materials
@@ -11,5 +13,6 @@
 
 
 ## References
-### Adafruit Learning Tutorials
+### 
+ Learning Tutorials
 * [Gemma M0 Microcontroller from Adafruit Overview](https://learn.adafruit.com/adafruit-gemma-m0/overview)
